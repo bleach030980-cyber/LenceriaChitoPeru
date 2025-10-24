@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lencería Fina - Colección Exclusiva</title>
+    <!-- Script de Tailwind CSS --><script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configuración de Tailwind para la fuente Inter --><script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'sans': ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'brand-pink': {
+                            50: '#fff1f2',
+                            100: '#ffe4e6',
+                            200: '#fecdd3',
+                            300: '#fda4af',
+                            400: '#fb7185',
+                            500: '#f43f5e',
+                            600: '#e11d48',
+                            700: '#be123c',
+                            800: '#9f1239',
+                            900: '#881337',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Importar la fuente Inter de Google Fonts --><link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Estilo base para asegurar que la fuente Inter se aplique */
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+    </style>
+</head>
+<body class="bg-brand-pink-50 text-gray-800">
+
+    <!-- Contenedor principal --><div class="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+
+        <!-- Encabezado --><header class="py-6 md:py-8">
+            <nav class="flex justify-between items-center">
+                <!-- Logo o Nombre de la Tienda --><a href="#" class="text-3xl md:text-4xl font-bold text-brand-pink-700 tracking-tight">
+                    Élégance
+                </a>
+                <!-- Menú de Navegación --><ul class="flex space-x-4 md:space-x-6">
+                    <li><a href="#" class="text-gray-600 hover:text-brand-pink-600 font-medium transition duration-200">Colecciones</a></li>
+                    <li><a href="#" class="text-gray-600 hover:text-brand-pink-600 font-medium transition duration-200">Nosotras</a></li>
+                    <li><a href="#" class="text-gray-600 hover:text-brand-pink-600 font-medium transition duration-200">Contacto</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- Sección de Héroe --><section class="my-8">
+            <div class="relative w-full h-[60vh] max-h-[500px] rounded-2xl overflow-hidden shadow-lg">
+                <!-- Imagen 5 (rosa, frontal) como imagen principal del héroe --><img src="Image01.jpg" 
+                     alt="Modelo luciendo lencería de satén rosa" 
+                     class="w-full h-full object-cover object-center"
+                     onerror="this.src='https://placehold.co/1200x500/fecdd3/881337?text=Lencería+Exclusiva'; this.onerror=null;">
+                <!-- Superposición de texto --><div class="absolute inset-0 bg-black bg-opacity-30 flex flex-col items-center justify-center text-center p-4">
+                    <h1 class="text-4xl sm:text-5xl md:text-6xl font-bold text-white tracking-tight drop-shadow-md">
+                        Descubre tu Belleza Interior
+                    </h1>
+                    <!-- Grid de Categorías<p class="mt-4 text-lg text-white max-w-md drop-shadow">
+                        Nuestra nueva colección de satén y encaje diseñada para ti. -->
+                    </p>
+                    
+                </div>
+            </div>
+        </section>
+
+        <!-- Título de la sección de Categorías --><section class="py-16 sm:py-24">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-brand-pink-800 mb-12">
+                Explora Nuestras Categorías
+            </h2>
+
+            <!-- Grid de Categorías --><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <!-- Tarjeta de Categoría 1: Conjuntos de Encaje (Imagen 9) --><div class="bg-white rounded-2xl shadow-xl overflow-hidden group transition-transform duration-300 transform hover:scale-105">
+                    <div class="h-96 w-full overflow-hidden">
+                        <img src="Image 1.jpg" 
+                             alt="Collage de conjuntos de lencería de encaje" 
+                             class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-110"
+                             onerror="this.src='https://placehold.co/600x600/fecdd3/881337?text=Encaje'; this.onerror=null;">
+                    </div>
+                    <div class="p-6 text-center">
+                        <h3 class="text-2xl font-semibold text-brand-pink-700">Conjuntos de Encaje</h3>
+                        <p class="text-gray-600 mt-2">Delicadeza y sensualidad en cada pieza.</p>
+                        <a href="#" class="mt-4 inline-block text-brand-pink-600 font-medium hover:text-brand-pink-800">Ver más &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Tarjeta de Categoría 2: Babydolls y Transparencias (Imagen 10) --><div class="bg-white rounded-2xl shadow-xl overflow-hidden group transition-transform duration-300 transform hover:scale-105">
+                    <div class="h-96 w-full overflow-hidden">
+                        <img src="Image 11.jpg" 
+                             alt="Collage de babydolls y lencería transparente" 
+                             class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-110"
+                             onerror="this.src='https://placehold.co/600x600/fecdd3/881337?text=Babydolls'; this.onerror=null;">
+                    </div>
+                    <div class="p-6 text-center">
+                        <h3 class="text-2xl font-semibold text-brand-pink-700">Babydolls y Pijamas</h3>
+                        <p class="text-gray-600 mt-2">Para noches inolvidables y dulces sueños.</p>
+                        <a href="#" class="mt-4 inline-block text-brand-pink-600 font-medium hover:text-brand-pink-800">Ver más &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Tarjeta de Categoría 3: Pijamas de Satén (Imagen 7) --><div class="bg-white rounded-2xl shadow-xl overflow-hidden group transition-transform duration-300 transform hover:scale-105">
+                    <div class="h-96 w-full overflow-hidden">
+                        <img src="Image 8.jpg" 
+                             alt="Collage de pijamas cortos de satén" 
+                             class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-110"
+                             onerror="this.src='https://placehold.co/600x600/fecdd3/881337?text=Pijamas+Satén'; this.onerror=null;">
+                    </div>
+                    <div class="p-6 text-center">
+                        <h3 class="text-2xl font-semibold text-brand-pink-700">Pijamas de Satén</h3>
+                        <p class="text-gray-600 mt-2">Comodidad y elegancia para tu descanso.</p>
+                        <a href="#" class="mt-4 inline-block text-brand-pink-600 font-medium hover:text-brand-pink-800">Ver más &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Tarjeta de Categoría 4: Batas y Conjuntos (Imagen 3) --><div class="bg-white rounded-2xl shadow-xl overflow-hidden group transition-transform duration-300 transform hover:scale-105">
+                    <div class="h-96 w-full overflow-hidden">
+                        <img src="Image 4.jpg" 
+                             alt="Collage de batas de satén" 
+                             class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-110"
+                             onerror="this.src='https://placehold.co/600x600/fecdd3/881337?text=Batas'; this.onerror=null;">
+                    </div>
+                    <div class="p-6 text-center">
+                        <h3 class="text-2xl font-semibold text-brand-pink-700">Batas Elegantes</h3>
+                        <p class="text-gray-600 mt-2">El complemento perfecto para tus noches.</p>
+                        <a href="#" class="mt-4 inline-block text-brand-pink-600 font-medium hover:text-brand-pink-800">Ver más &rarr;</a>
+                    </div>
+                </div>
+                
+                <!-- Tarjeta de Categoría 5: Colección Curvy (Imagen 8) --><div class="bg-white rounded-2xl shadow-xl overflow-hidden group transition-transform duration-300 transform hover:scale-105">
+                    <div class="h-96 w-full overflow-hidden">
+                        <img src="Image 9.jpg" 
+                             alt="Collage de lencería plus size" 
+                             class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-110"
+                             onerror="this.src='https://placehold.co/600x600/fecdd3/881337?text=Curvy'; this.onerror=null;">
+                    </div>
+                    <div class="p-6 text-center">
+                        <h3 class="text-2xl font-semibold text-brand-pink-700">Colección Curvy</h3>
+                        <p class="text-gray-600 mt-2">Diseños que celebran todas las curvas.</p>
+                        <a href="#" class="mt-4 inline-block text-brand-pink-600 font-medium hover:text-brand-pink-800">Ver más &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Tarjeta de Categoría 6: Pijamas y Conjuntos (Imagen 6) --><div class="bg-white rounded-2xl shadow-xl overflow-hidden group transition-transform duration-300 transform hover:scale-105">
+                    <div class="h-96 w-full overflow-hidden">
+                        <img src="Image 7.jpg" 
+                             alt="Collage de pijamas de algodón con encaje" 
+                             class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-110"
+                             onerror="this.src='https://placehold.co/600x600/fecdd3/881337?text=Pijamas'; this.onerror=null;">
+                    </div>
+                    <div class="p-6 text-center">
+                        <h3 class="text-2xl font-semibold text-brand-pink-700">Pijamas de Algodón</h3>
+                        <p class="text-gray-600 mt-2">Suavidad y confort para tu día a día.</p>
+                        <a href="#" class="mt-4 inline-block text-brand-pink-600 font-medium hover:text-brand-pink-800">Ver más &rarr;</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Sección de Galería de Favoritos --><section class="py-16 sm:py-24">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-brand-pink-800 mb-12">
+                Nuestros Favoritos
+            </h2>
+            
+            <!-- Masonry Grid (simplificado con CSS Grid) --><div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-6">
+                <!-- Imagen 2 (lencería roja) --><div class="rounded-lg shadow-md overflow-hidden transform hover:scale-105 transition-transform duration-300">
+                    <img src="Image 3.jpg" alt="Lencería de satén roja" class="h-auto w-full object-cover aspect-[3/4]" onerror="this.src='https://placehold.co/300x400/fecdd3/881337?text=Favorito+1'; this.onerror=null;">
+                </div>
+                <!-- Imagen 1 (lencería negra) --><div class="rounded-lg shadow-md overflow-hidden transform hover:scale-105 transition-transform duration-300">
+                    <img src="Image 4.jpg" alt="Lencería de satén negra" class="h-auto w-full object-cover aspect-[3/4]" onerror="this.src='https://placehold.co/300x400/fecdd3/881337?text=Favorito+2'; this.onerror=null;">
+                </div>
+                <!-- Imagen 4 (colección de varios colores) --><div class="rounded-lg shadow-md overflow-hidden transform hover:scale-105 transition-transform duration-300">
+                    <img src="Image 5.jpg" alt="Collage de lencería en varios colores" class="h-auto w-full object-cover aspect-[3/4]" onerror="this.src='https://placehold.co/300x400/fecdd3/881337?text=Favorito+3'; this.onerror=null;">
+                </div>
+                <!-- Imagen 5 (lencería rosa) --><div class="rounded-lg shadow-md overflow-hidden transform hover:scale-105 transition-transform duration-300">
+                    <img src="Image 6.jpg" alt="Lencería de satén rosa" class="h-auto w-full object-cover aspect-[3/4]" onerror="this.src='https://placehold.co/300x400/fecdd3/881337?text=Favorito+4'; this.onerror=null;">
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Pie de Página --><footer class="bg-white mt-16 border-t border-brand-pink-100">
+        <div class="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-8 text-center">
+            <p class="text-gray-500">
+                &copy; 2025 Élégance Lencería. Todos los derechos reservados.
+            </p>
+            <div class="flex justify-center space-x-4 mt-4">
+                <a href="#" class="text-gray-500 hover:text-brand-pink-600">Instagram</a>
+                <a href="#" class="text-gray-500 hover:text-brand-pink-600">Facebook</a>
+                <a href="#" class="text-gray-500 hover:text-brand-pink-600">Pinterest</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
